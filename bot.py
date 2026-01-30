@@ -2,7 +2,7 @@ import time, threading, schedule
 from telebot import TeleBot
 
 API_TOKEN = '<api_token>'
-bot = TeleBot("8311560244:AAF1Au71mC88OUFtYKvM4WnzB6_3an71rTw")
+bot = TeleBot("YOUR_TOKEN")
 
 
 @bot.message_handler(commands=['start'])
